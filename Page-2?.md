@@ -35,4 +35,4 @@ public void BadIdeaIntegrationTest()
 
 ```
 
-If we run this test, and checkout the code coverage, we should be at 68% for line coverage.
+If we run this test, and checkout the code coverage, we should be at 68% for line coverage. This is pretty good, but we're still going over the wire to test. Let's see how we can keep change this from an integration test to a unit test. [Next Page](Page 3)
