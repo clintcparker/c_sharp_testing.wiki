@@ -22,7 +22,7 @@ public void ExampleTest() {
 
 
 ###Fakes, Shims, and Stubs
-Above we see the word "shim" being used. There are 3 major parts to the fakes pattern. The fakes assembly itself, which is an xml file in the directory called fakes. This file contains the definitions of all your fake-able classes. These classes can be fakes in two ways, shims and stubs.
+Above we see the word "shim" being used. There are 3 major parts to the fakes pattern. The fakes assembly itself, which is an xml file in the directory called fakes. This file contains the definitions of all your fake-able classes. These classes act as fakes in two ways: "shims," and "stubs".
 
 Shims are used for defining the behaviors of classes which are not instantiated explicitly by the test. In our case, our code to be tested is using the itself instantiating an HttpClient, so we will use Shims.
 
