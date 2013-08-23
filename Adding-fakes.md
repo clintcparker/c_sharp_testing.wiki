@@ -44,3 +44,25 @@ private static void SetupBadIdeaHttpShims(){
         };
 }
 ```
+I like to put Shim setups into reusable private methods.
+
+In this setup, we using the awesome power of "AllInstances."
+```csharp
+ShimHttpClient.AllInstances.GetAsyncString = (client, s) => {}
+```
+
+Explanation of the above: 
+Hijack **All** instances of the HttpClient class. This scope is code touched within the execution of the using statement. For all HttpClients, set the behavior of the method HttpClint.GetAsync(string url) as that of the anonymous function defined here.
+
+This is a fantastic tool. In the past I would've had to make an interface plus an adapter, adding complication to the code I'm testing just to test it. With the code above, I haven't had to touch the code I'm actually testing.
+
+Back to the actual setup. We're telling GetAsync to always return a successful HttpResponse object with predefined content. We do have access to the state of the client at the time pf request, as well as to the string parameter value, which is really nice for having conditional behaviors for the same shimmed method.
+
+We're also using Task.FromResult(). This has been a life saver for testing async methods. It works exactly like the name implies.
+
+With the shim setup shown, we can have confidence that our tests will perform consistently and are agnostic of their environment.
+
+Even with all the awesomeness fakes has brought, we still won't have 100% test coverage. The private method takes an optional parameter, which alters the flow.
+
+So lets all test our private methods. [Testing Your Privates](Testing-Your-Privates)
+
