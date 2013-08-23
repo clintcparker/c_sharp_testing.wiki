@@ -62,3 +62,7 @@ namespace FakesTesting
 ```
 	
 As you can see this application has dependencies on http://badideas.herokuapp.com, a poorly engineered site that goes down often.
+
+We'll need to somehow remove the external dependency, so our tests can run in any environment. We'll do this by adding a [Microsoft Fakes] (http://msdn.microsoft.com/en-us/library/hh549175.aspx) reference.
+
+Let's take look at [Adding Fakes](Adding-Fakes)
