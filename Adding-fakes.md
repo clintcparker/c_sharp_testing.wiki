@@ -7,7 +7,7 @@ Adding fakes is actually surprisingly simple.
 
 Now that we have the fakes added, we can use them in our tests.
 
-One thing that is different w/ fakes is the syntax. All tests relying on the fakes **must** be inside a using statement. 
+One thing that is different w/ fakes is the syntax. All tests relying on the fakes **must** be inside a `using` statement. 
 
 **Example:**
 ```csharp
