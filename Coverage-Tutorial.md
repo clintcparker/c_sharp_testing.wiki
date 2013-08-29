@@ -5,3 +5,5 @@ The tutorial in it's present state has very basic examples. This is so the conce
 We will be testing a simple [class] (https://github.com/clintcparker/c_sharp_testing/blob/master/FakesTesting/BadIdea.cs) with public and private methods (one of each), that is dependent on the System.Net.Http dll and an external website.
 
 Let's take a look the class to be tested: [Bad Idea] (BadIdea)
+
+[Next Page] (BadIdea)
