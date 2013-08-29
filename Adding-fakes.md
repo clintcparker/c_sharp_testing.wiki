@@ -66,3 +66,4 @@ Even with all the awesomeness fakes has brought, we still won't have 100% test c
 
 So lets all test our private methods. [Testing Your Privates](Testing-Your-Privates)
 
+[Previous Page](Adding-Fakes) -- [Next Page](Testing-Your-Privates)
