@@ -37,4 +37,6 @@ Let's take a look at the test for our private method.
 
 Again, the syntax is really easy to use. One potential gotcha is that the private method is accessed via a magic string.
 
-Well, that's about it. With the techniques shown here, 100% test coverage is well within you reach. And when you get there, say hello.
+Well, that's about it. With the techniques shown here, 100% test coverage is well within your reach. And when you get there, say hello.
+
+[Previous Page](Testing-Your-Privates)
