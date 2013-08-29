@@ -39,4 +39,4 @@ Again, the syntax is really easy to use. One potential gotcha is that the privat
 
 Well, that's about it. With the techniques shown here, 100% test coverage is well within your reach. And when you get there, say hello.
 
-[Previous Page](Testing-Your-Privates)
+[Previous Page](Adding-Fakes)
