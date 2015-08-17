@@ -5,7 +5,7 @@ It's a funny phrase. It's also a common pain point of developers, and can lead t
 
 Seriously, there's got to be something better, right? In fact, there is: the [Microsoft.VisualStudio.TestTools.UnitTesting.PrivateObject](http://msdn.microsoft.com/en-us/library/microsoft.visualstudio.testtools.unittesting.privateobject.aspx) Class. 
 
-Your're not here to read the MSDN docs, so I'll read it to you:
+You're not here to read the MSDN docs, so I'll read it to you:
 Constructors:
   PrivateObject(Object) : Initializes a new instance of the PrivateObject class that creates the wrapper for the specified object.
 
